@@ -24,7 +24,7 @@
 12. AWS Lambda function triggered by CloudWatch Event. 
 13. Amazon Simple Storage Service (Amazon S3) service bucket to store Terraform state remotely. Amazon DynamoDB table to support state locking and consistency checking.
 
-### The following diagram shows the components of the infrastructure for Project0:
+### The following diagram shows the components of the infrastructure for Project1:
 
 
 ![Project 1 AWS Architecture Diagram](https://github.com/alexcoward/Project1Infrastructure/blob/kindradev/ServiceDiagram/ServiceDiagram2.png)
