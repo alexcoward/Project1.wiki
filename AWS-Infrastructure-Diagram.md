@@ -26,4 +26,5 @@
 
 ### The following diagram shows the components of the infrastructure for Project0:
 
-![Service Diagram](https://github.com/alexcoward/Project0/blob/master/Documentation/ServiceDiagram4MostRecent.png)
+
+![Project 1 AWS Architecture Diagram](https://github.com/alexcoward/Project1Infrastructure/blob/kindradev/ServiceDiagram/ServiceDiagram2.png)
