@@ -6,18 +6,18 @@
 
 ### AWS VPC (subnets, route tables, Internet Gateways, NAT instances, etc)
 
-1. One virtual private cloud (VPC) located in Region US West Oregon.
+1. One virtual private cloud (VPC) located in Region US West Oregon. VPC CIDR : 172.31.0.0/16.
 2. Three availability zones.
    - us-west-2a
    - us-west-2b
    - us-west-2c
 3. Three public subnets and three private subnets. One public and one private subnet is within each zone to increase availability. Any instances in the public subnet can send outbound traffic directly to the Internet, whereas any instances in the private subnet can't. The Internet cannot establish connections to entities within the private subnet.
-   - Public subnet 1
-   - Public subnet 2
-   - Public subnet 3
-   - Private subnet 1
-   - Private subnet 2
-   - Private subnet 3
+   - Public subnet 1, 172.31.0.0/19.
+   - Public subnet 2, 172.31.32.0/19.
+   - Public subnet 3, 172.64.64.0/19.
+   - Private subnet 1, 172.31.128.0/19.
+   - Private subnet 2, 172.31.160.0/19.
+   - Private subnet 3, 172.31.192.0/19.
 4. One network address translation (NAT) instance in Public subnet 1 associated with the NAT instance security group. It allows inbound/outbound http, https, ssh, and icmp traffic.
 5. Two routing tables.
    - Public route table
