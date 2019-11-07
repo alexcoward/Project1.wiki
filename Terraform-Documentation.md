@@ -48,4 +48,6 @@ For consistency it is generally preferred that you run the terraform tasks in th
 5. Enter `terraform apply`
 
 ### Website
-Our website is located at the following URLs:[www.teamaerialcsun.gq](www.teamaerialcsun.gq)[www.teamaerialcsun.gq](teamaerialcsun.gq)
+Our website is located at the following URLs:  
+[www.teamaerialcsun.gq](www.teamaerialcsun.gq)  
+[www.teamaerialcsun.gq](teamaerialcsun.gq)
