@@ -16,7 +16,7 @@ For quick reference our Terraform files are located at [Terraform Files](https:/
 ### Dependencies
 1. AWS CLI installed and configured 
 2. AWS credential file located at: `$HOME/.aws/credentials`  
-3. IAM permissions to make changes to the account 
+3. IAM administrator access to make changes to the AWS infrastructure   
 `
 {
     "Version": "2012-10-17",
