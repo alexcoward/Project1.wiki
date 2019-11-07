@@ -26,7 +26,7 @@
 
 ### Service infrastructure (EC2, Application Load Balancers (ALB), Route53, etc)
 
-1. One bastion of jump instance in Public subnet 1 associated with the bastion instance security group. It allows inbound ssh traffic from Team Aerial's members and from CSUN. It allows ssh, dns, http, and https traffic out.
+1. One bastion of jump instance in Public subnet 1 associated with the bastion instance security group. It allows inbound ssh traffic from Team Aerial's members and from CSUN. It allows all traffic out. This instance is additionally secured by Fail2ban which prevents brute-force attacks.
 2. Two EC2 web server type t2.micro instances. Web server 1 is located in Private subnet 2. Web server 2 is located in Private subnet 3. This is for fault tolerance. They are associated with the server security group. It allows inbound http, https, ssh, and icmp traffic. All traffic is allowed for egress. 
 3. One application load balancer (ALB) with session stickiness. It is associated with the server security group. It allows inbound http, https, ssh, and icmp traffic. All traffic is allowed for egress. The ALB functions in the Public Subnets of availability zones a and b. The targets are web servers 1 and 2.   
 4. Two Elastic IP addresses. One associated with the NAT instance and one associated with the bastion of jump instance. 
