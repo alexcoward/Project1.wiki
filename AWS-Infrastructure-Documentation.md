@@ -4,7 +4,7 @@
 2. One group, project1, that the two users belong to.
 3. One managed policy granting users permission for EC2 Instance Connect applied to the project1 group.
 
-_Non Automated Process: Users must be manually issued programmatic access to account resources by `Alex C.` After being added to the group the user will be issued a AWS Access Key ID and an AWS Secret Key so they may connect to the AWS infrastructure, users may be granted access to the AWS console through a separate process is needed_
+_Non Automated Process: Users must be manually issued programmatic access to account resources by `Alex C.` After being added to the group the user will be issued a AWS Access Key ID and an AWS Secret Key so they may connect to the AWS infrastructure, users may be granted access to the AWS console through a separate process if needed_
 
 ### AWS VPC (subnets, route tables, Internet Gateways, NAT instances, etc)
 
