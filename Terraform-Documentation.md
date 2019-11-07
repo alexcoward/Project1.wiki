@@ -17,7 +17,8 @@ For quick reference our Terraform files are located at [Terraform Files](https:/
 1. AWS CLI installed and configured 
 2. AWS credential file located at: `$HOME/.aws/credentials`  
 3. IAM permissions to make changes to the account 
-`{
+`
+{
     "Version": "2012-10-17",
     "Statement": [
         {
@@ -26,4 +27,5 @@ For quick reference our Terraform files are located at [Terraform Files](https:/
             "Resource": "*"
         }
     ]
-}`
+}
+`
