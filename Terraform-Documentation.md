@@ -34,7 +34,7 @@ For quick reference our production Terraform files are located at [Terraform Fil
 ### General deployment strategy
 
 For consistency it is generally preferred that you run the terraform tasks in the following order:
-1. Deploy backend
+1. Deploy Terraform Backend
 2. Deploy IAM
 3. Deploy VPC
 4. Deploy EC2
