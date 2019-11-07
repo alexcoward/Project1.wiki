@@ -1,3 +1,10 @@
+### Dependencies
+
+1. AWS CLI configured on your local computer
+2. AWS ec2-instance-connect installed on local computer
+3. Proper IAM permissions to push a public key via aws ec2-instance-connect
+4. Whitelisted IP address to access the bastion server
+
 ### The Ansible playbook is designed to do the following on two remote Ubuntu 16 LTS servers located in a private subnet (accessible by private IP): 
 
 1. Install and configure Apache2 and enable Apache2 modules needed for Artifactory
@@ -31,12 +38,3 @@ _The Ansible playbook is designed to **only** be run from a computer that has be
 5. Push or pull the modified host file into master branch  
 6. Run the Ansible playbook in place with the following command  
 `mssh ubuntu@[INSTANCE ID OF BASTION] "bash -s" < ~/Desktop/execute_playbook.sh`
-
-### Dependencies
-
-1. AWS CLI configured on your local computer
-2. AWS ec2-instance-connect installed on local computer
-3. Proper IAM permissions to push a public key via aws ec2-instance-connect
-4. Whitelisted IP address to access the bastion server
-
-
