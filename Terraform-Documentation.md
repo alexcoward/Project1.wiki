@@ -29,3 +29,10 @@ For quick reference our production Terraform files are located at [Terraform Fil
     ]
 }
 `
+
+### Running the Terraform files
+1. Request access to terraform backend S3 bucket
+2. Change directory into the folder you wish to deploy AWS resources with
+3. Enter `terraform init`
+4. Enter `terraform plan`
+5. Enter `terraform apply`
