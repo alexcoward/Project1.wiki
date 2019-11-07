@@ -7,3 +7,8 @@ For quick reference our Terraform files are located at [Terraform Files](https:/
 3. [Setup a VPC](https://github.com/alexcoward/Project1Infrastructure/tree/master/terraform/VPC) Subnets, route tables, internet gateway, NAT instance
 4. [Setup multiple EC2 instances](https://github.com/alexcoward/Project1Infrastructure/tree/master/terraform/EC2) Bastion, web severs, Route53 A records 
 5. [Setup a Lambda function and Amazon CloudWatch Events](https://github.com/alexcoward/Project1Infrastructure/tree/master/terraform/LAMBDA) to stop/start EC2 instances at regular intervals (Start at 8AM Mon-Fri, Stop at 8PM Mon-Fri)
+
+### Each folder contains the following files  
+`main.tf` The main Terraform file 
+`variables.tf` For user supplied variables
+`outputs.tf` For outputs that are needed for the modules and useful for the programmer running the Terraform file
