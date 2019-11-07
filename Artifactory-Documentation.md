@@ -13,5 +13,6 @@ For information about the installation of Artifactory look here: [Artifactory In
 1. Our version of Artifactory is `6.13.1` located in the path `/opt`
 2. Artifactory runs on port 8081 by default
 2. We proxy HTTP request from port 80 through Apache2 to Artifactory's bundled Tomcat server
-3. We use the Apache2 rewrit module to redirect/rewrite requests for documentRoot to `teamaerialcsun.gq/artifactory`
+3. We also use the Apache2 rewrite module to redirect/rewrite requests for documentRoot to `teamaerialcsun.gq/artifactory`
 `www.teamaerialcsun.gq/artifactory`
+4. We enable sticky sessions on our load balancer for session management
