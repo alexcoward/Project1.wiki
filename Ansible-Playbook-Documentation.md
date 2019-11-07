@@ -12,7 +12,7 @@
 3. Install EC2 Instance Connect
 4. Install and configure Artifactory [Artifactory Install Info](https://www.jfrog.com/confluence/display/RTF/Installing+on+Linux+Solaris+or+Mac+OS)
 
-### Our Ansible playbook is designed to do the following on one remote Ubuntu 16 LTS bastion server located in the public domain (accessible as localhost/127.0.0.1):
+### The Ansible playbook is designed to do the following on one remote Ubuntu 16 LTS bastion server located in the public domain (accessible as localhost/127.0.0.1):
 
 1. Install and configure Fail2Ban to prevent brute force attacks on the bastion server
 2. Setup the AWS CLI with your IAM username and password
