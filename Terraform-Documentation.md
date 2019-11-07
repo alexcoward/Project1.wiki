@@ -12,3 +12,18 @@ For quick reference our Terraform files are located at [Terraform Files](https:/
 1. `main.tf` The main Terraform file  
 2. `variables.tf` For user supplied variables  
 3. `outputs.tf` For outputs that are needed / useful for the programmer running the Terraform file  
+
+### Dependencies
+1. AWS CLI installed and configured 
+2. AWS credential file located at: `$HOME/.aws/credentials`  
+3. IAM permissions to make changes to the account 
+`{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": "*",
+            "Resource": "*"
+        }
+    ]
+}`
