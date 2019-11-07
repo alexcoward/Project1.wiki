@@ -50,4 +50,4 @@ For consistency it is generally preferred that you run the terraform tasks in th
 ### Website
 Our website is located at the following URLs:  
 [www.teamaerialcsun.gq](www.teamaerialcsun.gq)  
-[www.teamaerialcsun.gq](teamaerialcsun.gq)
+[teamaerialcsun.gq](teamaerialcsun.gq)
