@@ -1,4 +1,4 @@
-### Our Ansible playbook is designed to do the following on two remote Ubuntu 16 LTS servers located in a private subnet (accessible by private IP): 
+### The Ansible playbook is designed to do the following on two remote Ubuntu 16 LTS servers located in a private subnet (accessible by private IP): 
 
 1. Install and configure Apache2 and enable Apache2 modules needed for Artifactory
 2. Install the Open Java Development Kit 11
@@ -16,8 +16,8 @@ _The Ansible playbook is designed to **only** be run from a computer that has be
 
 1. Clone the Project1Infrastructure repo  
 `git clone https://github.com/alexcoward/Project1Infrastructure.git`
-2. *Copy the file `Project1Infrastructure/ansible/execute_playbook.sh` to your desktop to avoid sharing secrets with the world
-3. Enter the following variables into the script
+2. *Copy the file `Project1Infrastructure/ansible/execute_playbook.sh` to your desktop to avoid sharing secrets with the world  
+3. Enter the following variables into the script  
 `ID1` 
 `DNS1`
 `AZ1`
@@ -26,10 +26,17 @@ _The Ansible playbook is designed to **only** be run from a computer that has be
 `AZ2`
 `DEFAULT_ACCESS_KEY`
 `DEFAULT_SECRET_KEY`
-4. Modify the hosts file in place with the private IP addresses of both servers
+4. Modify the hosts file in place with the private IP addresses of both servers  
 `server1 ansible_host=PRIVATE.IP.ADDRESS`
-5. Push or pull the modified host file into master branch
-6. Run the Ansible playbook in place with the following command
+5. Push or pull the modified host file into master branch  
+6. Run the Ansible playbook in place with the following command  
 `mssh ubuntu@[INSTANCE ID OF BASTION] "bash -s" < ~/Desktop/execute_playbook.sh`
+
+### Dependencies
+
+1. AWS CLI configured on your local computer
+2. AWS ec2-instance-connect installed on local computer
+3. Proper IAM permissions to push a public key via aws ec2-instance-connect
+4. Whitelisted IP address to access the bastion server
 
 
