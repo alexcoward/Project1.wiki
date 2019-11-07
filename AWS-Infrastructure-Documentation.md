@@ -37,3 +37,8 @@ _Non Automated Process: Users must be manually issued programmatic access to acc
 7. AWS Lambda function triggered by CloudWatch Event. 
 8. Amazon Simple Storage Service (Amazon S3) service bucket to store Terraform state remotely. Amazon DynamoDB table to support state locking and consistency checking.
 9. Additionally it should be noted that the way this project is configured, there are **NO** ssh keys used. 
+
+### Website
+Our website is located at the following URLs:  
+[www.teamaerialcsun.gq](www.teamaerialcsun.gq)  
+[teamaerialcsun.gq](teamaerialcsun.gq)
