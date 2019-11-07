@@ -1,0 +1,5 @@
+### Project1 Deployment
+
+1. Clone the Project1Infrastructure repository
+2. Use Terraform to deploy the AWS Infrastructure [Terraform Deployment Guide](https://github.com/alexcoward/Project1/wiki/Terraform-Documentation)
+3. Use Ansible to deploy the Artifactory Application and setup Fail2Ban on the bastion host [Ansible Deployment Guide](https://github.com/alexcoward/Project1/wiki/Ansible-Playbook-Documentation)
