@@ -31,6 +31,15 @@ For quick reference our production Terraform files are located at [Terraform Fil
 `
 4. Terraform installed locally
 
+### General deployment strategy
+
+For consistency it is generally preferred that you run the terraform tasks in the following order:
+1. Deploy backend
+2. Deploy IAM
+3. Deploy VPC
+4. Deploy EC2
+5. Deploy Lambda
+
 ### Running the Terraform files
 1. Request access to terraform backend S3 bucket
 2. Change directory into the folder you wish to deploy AWS resources with
