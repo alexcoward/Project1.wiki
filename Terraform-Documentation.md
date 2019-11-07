@@ -29,6 +29,7 @@ For quick reference our production Terraform files are located at [Terraform Fil
     ]
 }
 `
+4. Terraform installed locally
 
 ### Running the Terraform files
 1. Request access to terraform backend S3 bucket
