@@ -8,14 +8,28 @@
 ### Our Ansible playbook is designed to do the following on one remote Ubuntu 16 LTS bastion server located in the public domain (accessible as localhost/127.0.0.1):
 
 1. Install and configure Fail2Ban to prevent brute force attacks on the bastion server
+2. Setup the AWS CLI with your IAM username and password
 
 ### Running the Ansible playbook in place
 
 _The Ansible playbook is designed to **only** be run from a computer that has been whitelisted to connect via mssh to the bastion_ 
 
-1. Clone the Project1Infrastructure repo
+1. Clone the Project1Infrastructure repo  
 `git clone https://github.com/alexcoward/Project1Infrastructure.git`
-2. 
-
+2. *Copy the file `Project1Infrastructure/ansible/execute_playbook.sh` to your desktop to avoid sharing secrets with the world
+3. Enter the following variables into the script
+`ID1` 
+`DNS1`
+`AZ1`
+`ID2`
+`DNS2`
+`AZ2`
+`DEFAULT_ACCESS_KEY`
+`DEFAULT_SECRET_KEY`
+4. Modify the hosts file in place with the private IP addresses of both servers
+`server1 ansible_host=PRIVATE.IP.ADDRESS`
+5. Push or pull the modified host file into master branch
+6. Run the Ansible playbook in place with the following command
+`mssh ubuntu@[INSTANCE ID OF BASTION] "bash -s" < ~/Desktop/execute_playbook.sh`
 
 
