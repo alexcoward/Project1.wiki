@@ -3,7 +3,7 @@
 1. AWS CLI configured on your local computer
 2. AWS ec2-instance-connect installed on local computer
 3. Proper IAM permissions to push a public key via aws ec2-instance-connect
-4. Whitelisted IP address to access the bastion server
+4. Whitelisted public IP address to access the bastion server
 
 ### The Ansible playbook is designed to do the following on two remote Ubuntu 16 LTS servers located in a private subnet (accessible by private IP): 
 
